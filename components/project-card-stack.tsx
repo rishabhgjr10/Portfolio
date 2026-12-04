@@ -25,10 +25,10 @@ interface CardPose {
 const spring: Transition = { type: "spring", stiffness: 260, damping: 20 };
 
 const MAX_SHOTS = 5;
-const FAN_X_STEP = 32; // px between neighbouring cards
-const FAN_ROTATE_STEP = 7; // degrees between neighbouring cards
-const FAN_LIFT = 16; // px the centre card rises
-const FAN_ARCH = 6; // px each step away from centre drops back down
+const FAN_X_STEP = 24; // px between neighbouring cards
+const FAN_ROTATE_STEP = 6; // degrees between neighbouring cards
+const FAN_LIFT = 14; // px the centre card rises
+const FAN_ARCH = 5; // px each step away from centre drops back down
 
 /** Resting: cover in front, the next two tucked behind with a slight upward peek, any others hidden. */
 function restingPose(index: number): CardPose {
@@ -145,7 +145,7 @@ export default function ProjectCardStack({ screenshots, title, className }: Proj
                 src={src}
                 alt={`${title} screenshot ${i + 1}`}
                 fill
-                sizes="(min-width: 1024px) 400px, (min-width: 768px) 50vw, 100vw"
+                sizes="(min-width: 1024px) 360px, (min-width: 768px) 50vw, 100vw"
                 className="object-cover object-top"
                 priority={i === 0}
               />
